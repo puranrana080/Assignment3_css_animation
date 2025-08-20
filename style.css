@@ -1,0 +1,210 @@
+.sticky-section {
+    position: relative;
+    height: 400vh;
+    background-color: black;
+
+}
+
+
+.sticky-heading {
+    font-size: 100px;
+    font-weight: bold;
+    text-align: center;
+    position: sticky;
+    top: 30%;
+    color: white;
+    z-index: 1;
+    padding: 0 50px;
+}
+
+.card-container {
+    position: relative;
+    z-index: 3;
+    margin-top: 100vh;
+
+
+}
+
+.card1 {
+    margin-left: 5%;
+    width: 30%;
+    z-index: 5;
+    height: 400px
+}
+
+.card2 {
+    /* margin: 100px auto; */
+    margin-left: 50%;
+    width: 30%;
+    height: 400px
+}
+
+.card3 {
+    /* margin: 100px auto; */
+    margin-left: 30%;
+    width: 30%;
+    height: 400px
+}
+
+
+
+
+.jijo {
+    /* height:83vh; */
+    /* background-color: #f2f2f2; */
+    background-image: url("https://jijoventure.com/_next/static/media/dottedCurve.d567a6a2.svg");
+    background-size: cover;
+    padding: 62px 10px;
+    background-color: #f2f2f2;
+}
+
+.why {
+    font-size: 80px;
+    font-weight: 600;
+}
+.why::after{
+    border:4px solid green
+}
+
+
+
+.card-container {
+    min-height: 470px;
+    height: auto;
+    position: relative;
+
+
+}
+
+
+.head {
+    font-size: 20px;
+    line-height: 24.8px;
+    padding-top: 24px;
+    font-weight: bold;
+    font-family: libre;
+}
+
+.para {
+    font-size: 16px;
+    line-height: 27px;
+    padding-top: 12px;
+}
+
+
+
+
+.card {
+    position: absolute;
+    width: 25%;
+    background-color: #f2f2f2;
+    border-radius: 19px;
+    display: flex;
+    overflow-y: hidden;
+    justify-content: center;
+    align-items: center;
+    /* transition: transform 2s ease-in-out; */
+    border-radius: 15px;
+
+
+}
+
+.cardfirst {
+    animation-name: anime-0;
+    animation-duration: 15s;
+    animation-iteration-count: infinite;
+    animation-timing-function: linear;
+    animation-delay: 2s;
+    z-index: 10;
+    position: relative;
+
+}
+
+.cardSec {
+    margin-top: 100px;
+    animation-name: anime-1;
+    animation-duration: 15s;
+    animation-iteration-count: infinite;
+    animation-timing-function: linear;
+    animation-delay: 2s;
+    z-index: 10;
+    position: relative;
+    top: 130px
+}
+
+.cardthird {
+    animation-name: anime-2;
+    animation-duration: 15s;
+    animation-iteration-count: infinite;
+    animation-timing-function: linear;
+    animation-delay: 2s;
+    z-index: 10;
+    position: relative;
+
+}
+
+.card123 {
+    padding: 34px 20px;
+}
+
+@keyframes anime-0 {
+    0% {
+        transform: translate(0, 0);
+        z-index: 1;
+        background-color:blue;
+        border:2px solid green
+    }
+    33% {
+        transform: translate(200%, 0);
+        z-index: 11;
+        background-color:#FDFAF6
+    }
+    66% {
+        transform: translate(110%, 30%);
+        z-index: 11;
+        background-color: #990100;
+    }
+    100% {
+        transform: translate(0, 0);
+        z-index: 1;
+        background-color: #FDFAF6
+    }
+}
+
+@keyframes anime-1 {
+    0% {
+        transform: translate(0, 0);
+        z-index: 11;
+    }
+    33% {
+        transform: translate(-90%, -30%);
+        z-index: 11;
+    }
+    66% {
+        transform: translate(100%, -30%);
+        z-index: 1;
+    }
+    100% {
+        transform: translate(0, 0);
+        z-index: 11;
+    }
+}
+
+@keyframes anime-2 {
+    0% {
+        transform: translate(0, 0);
+        z-index: 11;
+    }
+    33% {
+        transform: translate(-90%, 30%);
+        z-index: 11;
+    }
+    66% {
+        transform: translate(-200%, 0);
+        z-index: 1;
+    }
+    100% {
+        transform: translate(0, 0);
+        z-index: 1;
+    }
+}
